@@ -36,13 +36,14 @@ jobs:
           path: assets/cve-vulnerability-classifier.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Generate Agroriego repository card
+      - name: Generate DogAtlas repository card
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: pin
-          options: username=Mr-Crux-Ansata&repo=Agroriego&title_color=FF4F9A&text_color=FFF0F6&icon_color=FF9FC2&bg_color=211923&border_color=FF4F9A&hide_border=false&border_radius=6&show_owner=true&description_lines_count=8
-          path: assets/Agroriego.svg
+          options: username=Dog-Atlas&repo=DogAtlas&title_color=FF4F9A&text_color=FFF0F6&icon_color=FF9FC2&bg_color=211923&border_color=FF4F9A&hide_border=false&border_radius=6&show_owner=true&description_lines_count=8
+          path: assets/DogAtlas.svg
           token: ${{ secrets.GITHUB_TOKEN }}
+          
       - name: Generate Agroriego repository card
         uses: stats-organization/github-readme-stats-action@v2
         with:
